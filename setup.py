@@ -7,6 +7,8 @@ with open(Path(__file__).parent / "requirements.txt") as fid:
     requirements = [str(r) for r in pkg_resources.parse_requirements(fid)]
 
 setup(
+    license="LicenseRef-MITNC-1.0",
+    license_files=["LICENSE"],
     name="mlx-moe",
     version="0.0.2",
     description="A tool to generate text with mlx-moe model.",
@@ -15,7 +17,6 @@ setup(
     author="Your Name",
     author_email="your.email@example.com",
     url="https://github.com/yourusername/yourproject",
-    license="MIT",
     install_requires=requirements,
     packages=[
         "mlx_moe",
